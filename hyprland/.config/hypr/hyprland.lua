@@ -6,7 +6,6 @@ local mainMod = "SUPER"
 
 -- Set programs that you use
 
-local terminal = ghostty
 local terminalStart = "ghostty --working-directory=$HOME"
 local fileManager = "thunar"
 local browser = "brave-browser"
@@ -150,12 +149,12 @@ hl.bind(mainMod .. " + TAB", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with
-hl.bind("ALT + mouse:272", hl.dsp.window.drag(), { mouse = true, drag = true })
+hl.bind("ALT + mouse:272", hl.dsp.window.drag())
 hl.bind("ALT + mouse:273", hl.dsp.window.resize(), { mouse = true })
-hl.bind(mainMod .. " + code:20", hl.dsp.window.resize({ x = -100, y = 0, relative = true }, { repeating = true }))
-hl.bind(mainMod .. " + code:21", hl.dsp.window.resize({ x = 100, y = 0, relative = true }, { repeating = true }))
-hl.bind(mainMod .. " + SHIFT +  code:20", hl.dsp.window.resize({ x = 0, y = 100, relative = true }, { repeating = true }))
-hl.bind(mainMod .. " + SHIFT + code:21", hl.dsp.window.resize({ x = 0, y = -100, relative = true }, { repeating = true }))
+hl.bind(mainMod .. " + code:20", hl.dsp.window.resize({ x = -100, y = 0, relative = true }), { repeating = true })
+hl.bind(mainMod .. " + code:21", hl.dsp.window.resize({ x = 100, y = 0, relative = true }), { repeating = true })
+hl.bind(mainMod .. " + SHIFT + code:20", hl.dsp.window.resize({ x = 0, y = 100, relative = true }), { repeating = true })
+hl.bind(mainMod .. " + SHIFT + code:21", hl.dsp.window.resize({ x = 0, y = -100, relative = true }), { repeating = true })
 
 
 -- Laptop multimedia keys for volume and LCD brightness
